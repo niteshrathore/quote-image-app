@@ -1,0 +1,10 @@
+{
+  "name": "Inspiration — Image Quotes",
+  "short_name": "ImageQuotes",
+  "description": "Beautiful quotes on stunning photography",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": []
+}
